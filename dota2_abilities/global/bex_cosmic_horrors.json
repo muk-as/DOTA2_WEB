@@ -1,0 +1,617 @@
+{
+  "result": {
+    "data": {
+      "abilities": [
+        {
+          "id": 1968,
+          "name": "bex_cosmic_horrors",
+          "name_loc": "Cosmic Horrors",
+          "desc_loc": "Bogg Shuggoth expels a glob at the targeted area. The glob roots, deals damage, applies Madness, and spawns an uncontrollable Cosmic Horror for each affected enemy.<br><br>Cosmic Horror attacks deal magic damage and apply Madness. They have %horror_resistance_share_percent%%% of Bex's armor and magic resistance.",
+          "lore_loc": "And from the issue of its flesh come the lesser hungers, each without eye or tongue, yet knowing well the savour of that which liveth.",
+          "notes_loc": [
+            "Each Cosmic Horror will prefer to attack the enemy they spawned on. When their preferred target is unavailable they will prioritize nearby heroes.",
+            "Structures are the lowest priority. Horrors deal %building_damage_multiplier%%% damage to structures."
+          ],
+          "shard_loc": "Increases Cosmic Horror lifetime. Cosmic Horrors now split into two Lesser Cosmic Horrors on death. Lesser Cosmic Horrors have %horror_lesser_health_percent%%% health, deal %horror_lesser_health_percent%%% damage, and deal %horror_lesser_madness_on_hit% Madness on hit.",
+          "scepter_loc": "",
+          "facets_loc": [],
+          "type": 0,
+          "behavior": "48",
+          "target_team": 0,
+          "target_type": 0,
+          "flags": 0,
+          "damage": 2,
+          "immunity": 4,
+          "dispellable": 2,
+          "max_level": 4,
+          "cast_ranges": [
+            900
+          ],
+          "cast_points": [
+            0.3
+          ],
+          "channel_times": [
+            0
+          ],
+          "cooldowns": [
+            16
+          ],
+          "durations": [
+            0
+          ],
+          "damages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mana_costs": [
+            90,
+            110,
+            130,
+            150
+          ],
+          "gold_costs": [],
+          "health_costs": [],
+          "special_values": [
+            {
+              "name": "min_range",
+              "values_float": [
+                200
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "projectile_travel_time",
+              "values_float": [
+                0.75
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "secondary_projectile_time_min",
+              "values_float": [
+                0.3
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "secondary_projectile_time_max",
+              "values_float": [
+                0.7
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_split_range_min",
+              "values_float": [
+                150
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_split_range_max",
+              "values_float": [
+                250
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_eject_range_min",
+              "values_float": [
+                250
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_eject_range_max",
+              "values_float": [
+                400
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_overshoot_range",
+              "values_float": [
+                150
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "projectile_vision",
+              "values_float": [
+                400
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "impact_radius",
+              "values_float": [
+                275
+              ],
+              "is_percentage": false,
+              "heading_loc": "RADIUS:",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "impact_damage",
+              "values_float": [
+                50,
+                75,
+                100,
+                125
+              ],
+              "is_percentage": false,
+              "heading_loc": "IMPACT DAMAGE:",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "impact_madness",
+              "values_float": [
+                8
+              ],
+              "is_percentage": false,
+              "heading_loc": "IMPACT MADNESS:",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "root_duration",
+              "values_float": [
+                1,
+                1.5,
+                2,
+                2.5
+              ],
+              "is_percentage": false,
+              "heading_loc": "ROOT DURATION:",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horrors_per_hero",
+              "values_float": [
+                1
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_cosmic_horrors_horrors_per_hero",
+                  "value": 1,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_split_on_death",
+              "values_float": [
+                0
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [
+                1
+              ],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_health",
+              "values_float": [
+                110,
+                160,
+                210,
+                260
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_cosmic_horrors_health",
+                  "value": 175,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_lesser_health_percent",
+              "values_float": [
+                0
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [
+                50
+              ],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_resistance_share_percent",
+              "values_float": [
+                50
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_damage_tooltip",
+              "values_float": [
+                18,
+                24,
+                30,
+                36
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_damage",
+                  "value": 20,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_damage_min",
+              "values_float": [
+                16,
+                22,
+                28,
+                34
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_damage",
+                  "value": 20,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_damage_max",
+              "values_float": [
+                20,
+                26,
+                32,
+                38
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_damage",
+                  "value": 20,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_lesser_damage_percent",
+              "values_float": [
+                0
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [
+                50
+              ],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_xp_bounty",
+              "values_float": [
+                5
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_gold_bounty_min",
+              "values_float": [
+                8
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_gold_bounty_max",
+              "values_float": [
+                10
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_lesser_bounty_percent",
+              "values_float": [
+                0
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [
+                50
+              ],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_speed",
+              "values_float": [
+                350,
+                360,
+                370,
+                380
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_haste",
+                  "value": 100,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_attack_speed",
+              "values_float": [],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_haste",
+                  "value": 100,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_lifetime",
+              "values_float": [
+                14
+              ],
+              "is_percentage": false,
+              "heading_loc": "HORROR LIFETIME:",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_horror_lifetime",
+                  "value": 5,
+                  "operation": 0
+                }
+              ],
+              "values_shard": [
+                5
+              ],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_search_radius",
+              "values_float": [
+                2000
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "madness_on_hit",
+              "values_float": [
+                4
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "horror_lesser_madness_on_hit",
+              "values_float": [
+                2
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "building_damage_multiplier",
+              "values_float": [
+                25
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "AbilityCastRange",
+              "values_float": [
+                900
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "AbilityCastPoint",
+              "values_float": [
+                0.3
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "AbilityManaCost",
+              "values_float": [
+                90,
+                110,
+                130,
+                150
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            },
+            {
+              "name": "AbilityCooldown",
+              "values_float": [
+                16
+              ],
+              "is_percentage": false,
+              "heading_loc": "",
+              "bonuses": [
+                {
+                  "name": "special_bonus_unique_bex_cosmic_horrors_cooldown",
+                  "value": 2,
+                  "operation": 2
+                }
+              ],
+              "values_shard": [],
+              "values_scepter": [],
+              "required_facet": ""
+            }
+          ],
+          "is_item": false,
+          "ability_has_scepter": false,
+          "ability_has_shard": true,
+          "ability_is_granted_by_scepter": false,
+          "ability_is_granted_by_shard": false,
+          "ability_is_innate": false,
+          "item_cost": 0,
+          "item_initial_charges": 0,
+          "item_neutral_tier": 4294967295,
+          "item_stock_max": 0,
+          "item_stock_time": 0,
+          "item_quality": 0
+        }
+      ]
+    },
+    "status": 1
+  }
+}
